@@ -23,4 +23,4 @@ High-contrast subjects. Faces, logos, single objects, silhouettes. Busy low-cont
 
 ## Why it exists
 
-Built to learn how skills package real capability, not just style. This one bundles a working script, so it does something an agent gets wrong on its own.
+An experiment in turning a prompt into a reusable skill. Alongside the prompt is a working script that solves a task AI agents don't consistently handle by themselves.
